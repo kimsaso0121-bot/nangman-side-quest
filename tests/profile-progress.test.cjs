@@ -67,7 +67,8 @@ test('gender is a simple shared setting, both existing tabs remain, and all sett
  const html=fs.readFileSync('index.html','utf8'),nav=fs.readFileSync('navigation.js','utf8');
  assert.equal((html.match(/role="tab"/g)||[]).length,2);assert.equal((html.match(/id="profileGender"/g)||[]).length,1);
  assert(html.includes('value="unspecified">미설정'));assert(html.includes('value="female">여'));assert(html.includes('value="male">남'));
- for(const id of ['profileGender','companionList','schoolList'])assert(nav.split('\n').find(l=>l.startsWith("$('#"+id+"').onchange=")).includes('progress()'));
+ for(const id of ['companionList','schoolList'])assert(nav.split('\n').find(l=>l.startsWith("$('#"+id+"').onchange=")).includes('progress()'));
+ assert(nav.split('\n').find(l=>l.startsWith("$('#profileGender').onchange=")).includes('renderQuestView()'));
 });
 
 test('compact gender select matches filter tones and chevron without enlarging its measured size',()=>{
