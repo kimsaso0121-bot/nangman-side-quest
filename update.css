@@ -12,7 +12,6 @@ body,button,input,select,dialog{font-weight:500;font-synthesis:none}
 @media(max-width:540px){
   .topbar .brand-title{font-size:19px}
   .topbar .seal{width:28px;height:30px;font-size:7px}
-  #questDetail>header h2{font-size:25px}
 }
 .topbar nav>button,.topbar nav>a{display:flex;flex-direction:column;justify-content:center;gap:2px}
 .topbar nav .nav-label{display:block!important;font-family:var(--display);font-size:11px;font-weight:500;line-height:1.15}
@@ -88,8 +87,13 @@ dialog:is(#ownedDialog,#backupDialog,#helpDialog,#sourceDialog)>form>header{just
 @media(min-width:821px) and (max-width:1199px){.controls>label.difficulty-control{grid-column:2;grid-row:1}.controls>label.search-control{grid-column:3;grid-row:1}}
 @media(max-width:820px){
   .controls>label.difficulty-control{grid-column:2;grid-row:1}.controls>label.search-control{grid-column:1 / -1;grid-row:3}
-  .quest{min-height:68px}
-  .quest strong{font-size:18px}
+  .intro h1{font-size:clamp(23px,6.65vw,24px)}
+  .quest{min-height:60px;padding-top:6px;padding-bottom:6px}
+  .quest strong{font-size:16px;line-height:1.35}
+  .quest>b,.quest:nth-child(3n+2)>b,.quest:nth-child(3n)>b{flex-basis:42px!important;width:42px!important;min-width:42px!important;max-width:42px!important;height:42px!important;min-height:42px!important;max-height:42px!important}
+  #questDetail>header{padding-bottom:17px}
+  #questDetail>header h2{font-size:24px}
+  .detail-body{padding-top:12px}
   .statuses button{padding-left:12px;padding-right:12px}
 }
 @media(max-width:390px){.topbar nav>button,.topbar nav>a{min-width:34px;padding-left:5px;padding-right:5px}}
